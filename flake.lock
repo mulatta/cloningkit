@@ -8,11 +8,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1795263147,
-        "narHash": "sha256-df+DiHtWfHvm6QnwWh5mgY27KXoAXvguBgNVpNIR8f8=",
+        "lastModified": 1796061517,
+        "narHash": "sha256-U+aK/a0ngYTTw2S8TTAFkD+I1sM9ELeeZd7ufmzqTzY=",
         "owner": "SBEE-Lab",
         "repo": "bioinformatics-toolkits",
-        "rev": "f7546159f131787199afc2afba3f52a320bf9da1",
+        "rev": "2d91b365d38983cadda0017e733c333ed1ffb3ea",
         "type": "github"
       },
       "original": {
@@ -52,11 +52,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793956548,
-        "narHash": "sha256-4Ml+sg6VyqMQMHb1X/wtwRbo/ORd+qJRnyF0yOThQB4=",
+        "lastModified": 1795365214,
+        "narHash": "sha256-UdYVmQfpANRFa99axBbhPjXJTcccPw58p08QjgKLT+c=",
         "owner": "numtide",
         "repo": "treefmt-nix",
-        "rev": "a0c62241aeda51fb2d57f575b5ae4e9d81e9580a",
+        "rev": "6aa787b0a60d9ed451f38f48fef8e41f06766e84",
         "type": "github"
       },
       "original": {
